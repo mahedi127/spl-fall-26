@@ -10,7 +10,7 @@ Welcome to my programming practice repository!
 - **Section:F**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
+- **Trimester:2nd**
 - **Instructor:**
 
 ## About This Repository
